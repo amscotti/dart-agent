@@ -1,0 +1,21 @@
+name: dart_agent
+description: A proof-of-concept multi-agent research assistant built with Dart, demonstrating LLM agent orchestration using Dart Isolates for true parallelism.
+version: 1.0.0
+repository: https://github.com/amscotti/dart-agent
+
+environment:
+  sdk: ^3.10.4
+
+# Add regular dependencies here.
+dependencies:
+  path: ^1.9.0
+  dartantic_ai: ^2.2.2
+  dotenv: ^4.2.0
+  json_schema: ^5.2.1
+  logging: ^1.2.0
+  mcp_dart: ^1.2.1
+  nocterm: ^0.3.5
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.29.0
